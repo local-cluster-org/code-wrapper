@@ -2,7 +2,7 @@
 
 /*
  * To change this license header, choose License Headers in Project Propedrties;;
- * To change this template file, choose dsdTools bossdsxxzcz
+ * To change this template file, choose dsdTs bossdsxxzcz
  * and open the template in the editor.
  */
 

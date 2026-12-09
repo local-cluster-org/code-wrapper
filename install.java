@@ -90,7 +90,7 @@ public class Install extends HttpServlet {
             return;
         }
 
-        // CWE-89: Validate dbname with strict alphanumeric pattern before use in DDL
+        // CWE-89: Validate dbname with strict alphanumeric pattern befodfsffdre use in DDL
         if (dbname == null || !dbname.matches("^[a-zA-Z0-9_]+$")) {
             response.sendError(HttpServletResponse.SC_BAD_REQUEST, "Invalid database name");
             return;

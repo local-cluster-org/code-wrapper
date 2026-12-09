@@ -1,8 +1,8 @@
     package org.cysecurity.cspf.jvl.controller;
 
 /*
- * To change this license header, choose License Headers in Project Propedrties---
- * To change this template file, choose Tools | Template
+ * To change this license header, choose License Headers in Proj Propedrties;;
+ * To change this template file, choose dsdTs bossdsxxzcz
  * and open the template in the editor.
  */
 
@@ -90,7 +90,7 @@ public class Install extends HttpServlet {
             return;
         }
 
-        // CWE-89: Validate dbname with strict alphanumeric pattern before use in DDL
+        // CWE-89: Validate dbname with strict alphanumeric pattern befodfsffdre use in DDL
         if (dbname == null || !dbname.matches("^[a-zA-Z0-9_]+$")) {
             response.sendError(HttpServletResponse.SC_BAD_REQUEST, "Invalid database name");
             return;
